@@ -1,5 +1,5 @@
 /* Service Worker de la tarjeta del cliente: cache offline + avisos locales. */
-const CACHE = 'fidelidad-v19';
+const CACHE = 'fidelidad-v20';
 const ASSETS = [
   './',
   './index.html',
